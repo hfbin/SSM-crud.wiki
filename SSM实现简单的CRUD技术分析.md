@@ -1,5 +1,6 @@
 #### **基础环境搭建**
 • 1、在idea创建一个maven工程 
+
 • 2、引入项目依赖的jar包
 >• spring
 • springmvc 
@@ -10,6 +11,7 @@
 • 其他（jstl，servlet-api，junit） 
 
 • 3、引入bootstrap前端框架 
+
 • 4、编写ssm整合的关键配置文件 
 >web.xml，spring,springmvc,mybatis，使用mybatis的逆向工程生成对应的bean以 及mapper      mybatis逆向工程参考链接http://blog.csdn.net/qq_33524158/article/details/78442664
 
