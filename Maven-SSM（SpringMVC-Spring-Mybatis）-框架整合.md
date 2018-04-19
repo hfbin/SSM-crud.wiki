@@ -1,4 +1,4 @@
-####**在整合之前先介绍一下Maven:**
+#### **在整合之前先介绍一下Maven:**
 >Maven是一个项目管理工具，它包含了一个项目对象模型 (Project Object Model)，一组标准集合，一个项目生命周期(Project Lifecycle)，一个依赖管理系统(Dependency Management System)，和用来运行定义在生命周期阶段(phase)中插件(plugin)目标(goal)的逻辑。当你使用Maven的时候，你用一个明确定义的项目对象模型来描述你的项目，然后Maven可以应用横切的逻辑，这些逻辑来自一组共享的（或者自定义的）插件。
  Maven 有一个生命周期，当你运行 mvn install 的时候被调用。这条命令告诉 Maven 执行一系列的有序的步骤，直到到达你指定的生命周期。遍历生命周期旅途中的一个影响就是，Maven 运行了许多默认的插件目标，这些目标完成了像编译和创建一个 JAR 文件这样的工作。
 此外，Maven能够很方便的帮你管理项目报告，生成站点，管理JAR文件，等等。：
@@ -19,7 +19,7 @@ mvntomcat:run 启动tomcat服务
 mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳过测试类
 
 好Maven就介绍到这里！！！
-####**Spring SpringMVC Mybatis基本概念**
+#### **Spring SpringMVC Mybatis基本概念**
 
 1、Spring
 
@@ -44,7 +44,7 @@ mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳
 >在这说明一点创建完之后文件夹有些不完整需要自己创建java源文件目录还有测试（test）目录
 
 
-#####**先从pom.xml文件入手**
+##### **先从pom.xml文件入手**
 具体需要加入什么jar，看自己的功能所需 , 可以到官网查https://mvnrepository.com
 
 下面是我pom.xml的内容（包括spring+springmvc+mybatis等相关jar包）：
@@ -218,7 +218,7 @@ mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳
 ```
 
 
-####**在resources 下创建mybatis-config.xml配置文件：**
+#### **在resources 下创建mybatis-config.xml配置文件：**
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -246,7 +246,7 @@ mvn clean package -Dmaven.test.skip=true:清除以前的包后重新打包，跳
 
 
 ```
-####**在resources 下创建dbconfig.properties配置文件：**
+#### **在resources 下创建dbconfig.properties配置文件：**
 
 这个数据库连接的一些常量配置 等一下会在spring中链接数据库是需要引用的
 ```
@@ -255,7 +255,7 @@ jdbc.driverClass=com.mysql.jdbc.Driver
 jdbc.user=root
 jdbc.password=1010
 ```
-####**在resources 下创建applicationContext.xml配置文件：**
+#### **在resources 下创建applicationContext.xml配置文件：**
 spring的配置文件 ，这里主要配置和业务逻辑有关的 :
 >配置数据库数据 
 配置Spring和MyBatis的整合
@@ -359,7 +359,7 @@ spring的配置文件 ，这里主要配置和业务逻辑有关的 :
 
 ```
 
-####**在webapp/WEB-INFO/ 下创建springmvc-servlet.xml配置文件：**
+#### **在webapp/WEB-INFO/ 下创建springmvc-servlet.xml配置文件：**
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -390,7 +390,7 @@ spring的配置文件 ，这里主要配置和业务逻辑有关的 :
 
 ```
 
-####**修改webapp/WEB-INFO/ 下web.xml配置文件：**
+#### **修改webapp/WEB-INFO/ 下web.xml配置文件：**
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -476,9 +476,9 @@ spring的配置文件 ，这里主要配置和业务逻辑有关的 :
 
 到这目前已经整合结束了 只剩下测试了！
 
-#####**由于是新创建的项目Tomcat跟Maven都要重新配。在这教一下大家如何配置Tomcat跟Maven运行配置**
+##### **由于是新创建的项目Tomcat跟Maven都要重新配。在这教一下大家如何配置Tomcat跟Maven运行配置**
 
-####tomcat配置
+#### tomcat配置
 
 第一步
 
@@ -506,7 +506,7 @@ spring的配置文件 ，这里主要配置和业务逻辑有关的 :
 到这完成tomcat 的配置
 ![这里写图片描述](http://img.blog.csdn.net/20171027020654010?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvcXFfMzM1MjQxNTg=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
-####maven运行配置
+#### maven运行配置
 
 具体下载安装以及本地库在这不做详细介绍，maven官网下载地址http://maven.apache.org/download.cgi
 
@@ -603,16 +603,16 @@ public class IndexController {
 
 其实到这只能说明一点Spring跟SpringMVC整合完美成功！！！！
 
-####要跟Mybatis整合还是需要一个案例讲解，在后面的时间段里我会通过讲解ssm的一个crud来详细的介绍Mybatis.
+#### 要跟Mybatis整合还是需要一个案例讲解，在后面的时间段里我会通过讲解ssm的一个crud来详细的介绍Mybatis.
 
-####上面只是介绍了mybatis跟spring配置，在此希望你能关注我，下一篇文章会着重的介绍mybatis。
+#### 上面只是介绍了mybatis跟spring配置，在此希望你能关注我，下一篇文章会着重的介绍mybatis。
 
 **如果你等不及我更新可以先到我的GiuHub上面看我的源码**  https://github.com/hfbin/SSM-crud
 ![这里写图片描述](http://img.blog.csdn.net/20171027110002365?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvcXFfMzM1MjQxNTg=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 
 
-###**效果图：**
+### **效果图：**
 
 ![这里写图片描述](http://img.blog.csdn.net/20171027110436398?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvcXFfMzM1MjQxNTg=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
